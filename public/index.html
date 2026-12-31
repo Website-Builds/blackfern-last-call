@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackfern: Last Call — Ranger Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="crt"></div>
+<header>
+  <div class="brand"><span class="rec">●</span> BLACKFERN RANGER STATION <span class="dim">/ LOST-HIKER TRACKER</span></div>
+  <div class="hud">
+    <div class="pill" id="status">NO ACTIVE CALL</div>
+    <div class="pill">⏱ <span id="clock">00:00</span></div>
+    <div class="pill batt"><span>PHONE</span><div class="bar"><div id="batt"></div></div><span id="battPct">--%</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="mapwrap">
+    <canvas id="map"></canvas>
+    <div class="legend">
+      <span><i class="dot you"></i>Wren</span>
+      <span><i class="dot tower"></i>Fire tower</span>
+      <span><i class="dot cover"></i>Somewhere to hide</span>
+      <span><i class="dot stag"></i>Motion detected</span>
+    </div>
+    <div id="overlay" class="overlay hidden"><div class="ovtitle" id="ovTitle"></div><div class="ovsub" id="ovSub"></div></div>
+  </section>
+
+  <aside>
+    <div class="call">
+      <div class="label">CALL WREN</div>
+      <div class="phone" id="phone">—</div>
+      <div class="hint">Call the number. Wren is lost in the forest with 7 minutes of battery. You have the map. Talk her to the fire tower. Something is hunting her.</div>
+      <div id="sim" class="sim hidden">
+        <div class="label">…OR CALL FROM THIS BROWSER</div>
+        <input id="code" class="hidden" placeholder="demo code" autocomplete="off">
+        <button id="callBtn">📞 Start call</button>
+        <form id="say" class="hidden"><input id="sayText" placeholder="type what you say, or just talk" autocomplete="off"><button>Say</button></form>
+        <div id="micNote" class="hint"></div>
+      </div>
+    </div>
+    <div class="label">LINE TRANSCRIPT</div>
+    <div id="log" class="log"></div>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
