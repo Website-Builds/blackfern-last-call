@@ -12,7 +12,7 @@
 - [ ] Create Anthropic credentials (`ant auth login`, or an API key stored in your host's secret settings, never in chat or in the repo).
 - [ ] Deploy (Render: connect the repo, and `render.yaml` does the rest), set `PUBLIC_HOST`, `TWILIO_AUTH_TOKEN` and `PHONE_NUMBER`, point the number at `https://PUBLIC_HOST/voice`, then call it and win once.
 - [ ] Record a demo video (≤3 min, check the rule): screen-record the tracker while you play a call on speakerphone. Show one escape and one death. Upload it to YouTube as public or unlisted, as the rules require.
-- [ ] Push the repo to GitHub as public, if the rules require an open repo.
+- [x] Push the repo to GitHub as public (done: https://github.com/Website-Builds/blackfern-last-call).
 - [ ] Fill in the links below and paste each section into Devpost.
 
 ---
@@ -64,5 +64,5 @@ twilio, conversationrelay, programmable-voice, claude, anthropic, node.js, webso
 ## Links
 - Call it: `<your Twilio number>`
 - Live tracker: `https://<PUBLIC_HOST>/`
-- Code: `https://github.com/<you>/blackfern-last-call`
+- Code: https://github.com/Website-Builds/blackfern-last-call
 - Demo video: `<YouTube link>`
